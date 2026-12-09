@@ -1,0 +1,13 @@
+{
+  "appId": "com.warzonearena.game",
+  "appName": "WARZONE ARENA",
+  "webDir": "public",
+  "server": {
+    "url": "https://YOUR-GAME-DOMAIN.example",
+    "cleartext": false,
+    "allowNavigation": ["YOUR-GAME-DOMAIN.example"]
+  },
+  "android": {
+    "backgroundColor": "#080c0b"
+  }
+}
